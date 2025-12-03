@@ -1,0 +1,236 @@
+/* --- GENERAL PAGE STYLE --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f8f3ea;
+    color: #4b2e1f;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+/* --- NAVIGATION --- */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d79c6c;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nav-logo h1 {
+    color: white;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-links a {
+    margin: 0 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #fdf1e6;
+    text-decoration: underline;
+}
+
+.nav-search input {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.nav-search button {
+    margin-left: 6px;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.hero-intro h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #7a5030;
+}
+
+.hero-intro p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.hero-intro button {
+    font-size: 16px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* --- SECTION TITLES --- */
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5a3e2b;
+    margin-bottom: 20px;
+}
+
+/* --- PRODUCTS --- */
+.category {
+    margin-bottom: 30px;
+}
+
+.category-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #7a5030;
+    margin-bottom: 15px;
+}
+
+.category-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.product {
+    background: #fffdf8;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.product h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #4b2e1f;
+}
+
+.product p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.product button {
+    font-weight: 600;
+}
+
+/* --- FORM CARDS --- */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #7a5030;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d3c5b5;
+    background: #fffdf8;
+    margin-bottom: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+form input:focus, form select:focus {
+    border-color: #b47b50;
+}
+
+.products-checkboxes .product-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff8ef;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #e9dcc8;
+}
+
+.products-checkboxes input[type="number"] {
+    width: 60px;
+}
+
+/* --- BUTTONS --- */
+button, .btn {
+    background: #c97e4e;
+    color: white;
+    padding: 10px 16px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: #a8683c;
+}
+
+/* --- TABLES --- */
+.orders-table, table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fffdf8;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.orders-table th, table th {
+    background: #e1c4a8;
+    color: #4b2e1f;
+    text-align: left;
+    padding: 12px;
+}
+
+.orders-table td, table td {
+    padding: 12px;
+    border-bottom: 1px solid #f0e6d8;
+}
+
+.orders-table tr:hover, table tr:hover {
+    background: #fff4e7;
+}
